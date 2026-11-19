@@ -1,0 +1,100 @@
+id,name,full_name,description,html_url,url
+2474719,getpython3.com,python/getpython3.com,getpython3.com page and resources.,https://github.com/python/getpython3.com,https://api.github.com/repos/python/getpython3.com
+3698918,community-starter-kit,python/community-starter-kit,Collection of resources for Python community organizers,https://github.com/python/community-starter-kit,https://api.github.com/repos/python/community-starter-kit
+4241382,psf-docs,python/psf-docs,PSF Docs,https://github.com/python/psf-docs,https://api.github.com/repos/python/psf-docs
+4299040,historic-python-materials,python/historic-python-materials,Contains some old pages from python.org,https://github.com/python/historic-python-materials,https://api.github.com/repos/python/historic-python-materials
+4389262,psf-chef,python/psf-chef,Chef configuration and cookbooks for the Python Software Foundation,https://github.com/python/psf-chef,https://api.github.com/repos/python/psf-chef
+5630360,psfoutreach,python/psfoutreach,PSF Outreach website,https://github.com/python/psfoutreach,https://api.github.com/repos/python/psfoutreach
+6127047,pythondotorg,python/pythondotorg,Source code for python.org,https://github.com/python/pythondotorg,https://api.github.com/repos/python/pythondotorg
+7053637,mypy,python/mypy,Optional static typing for Python,https://github.com/python/mypy,https://api.github.com/repos/python/mypy
+7567351,raspberryio,python/raspberryio,Source code for raspberry.io,https://github.com/python/raspberryio,https://api.github.com/repos/python/raspberryio
+8930173,pycon-code-of-conduct,python/pycon-code-of-conduct,pycon code of conduct,https://github.com/python/pycon-code-of-conduct,https://api.github.com/repos/python/pycon-code-of-conduct
+13414105,peps,python/peps,Python Enhancement Proposals,https://github.com/python/peps,https://api.github.com/repos/python/peps
+23242304,psf-salt,python/psf-salt,PSF infrastructure configuration,https://github.com/python/psf-salt,https://api.github.com/repos/python/psf-salt
+23553472,docsbuild-scripts,python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,https://github.com/python/docsbuild-scripts,https://api.github.com/repos/python/docsbuild-scripts
+24216135,planet,python/planet,Configuration for Python planets,https://github.com/python/planet,https://api.github.com/repos/python/planet
+24604008,typing,python/typing,Python static typing home. Hosts the documentation and a user help forum.,https://github.com/python/typing,https://api.github.com/repos/python/typing
+28198936,speed.python.org,python/speed.python.org,,https://github.com/python/speed.python.org,https://api.github.com/repos/python/speed.python.org
+31696383,typeshed,python/typeshed,"Collection of library stubs for Python, with static types",https://github.com/python/typeshed,https://api.github.com/repos/python/typeshed
+33739295,asyncio,python/asyncio,asyncio historical repository,https://github.com/python/asyncio,https://api.github.com/repos/python/asyncio
+40912239,buildbot,python/buildbot,Fork of BuildBot formerly running on buildbot.python.org,https://github.com/python/buildbot,https://api.github.com/repos/python/buildbot
+43700638,psf-packages,python/psf-packages,Packages for the PSF infrastructure,https://github.com/python/psf-packages,https://api.github.com/repos/python/psf-packages
+51875828,typed_ast,python/typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,https://github.com/python/typed_ast,https://api.github.com/repos/python/typed_ast
+54906742,the-knights-who-say-ni,python/the-knights-who-say-ni,CLA enforcement bot for Python organization projects,https://github.com/python/the-knights-who-say-ni,https://api.github.com/repos/python/the-knights-who-say-ni
+58329029,devinabox,python/devinabox,Documentation and tools to help host a sprint on Python core development,https://github.com/python/devinabox,https://api.github.com/repos/python/devinabox
+60299360,pythontestdotnet,python/pythontestdotnet,source of pythontest.net (resources used for Python test suite),https://github.com/python/pythontestdotnet,https://api.github.com/repos/python/pythontestdotnet
+61229691,pythonineducation.org,python/pythonineducation.org,The pythonineducation.org website,https://github.com/python/pythonineducation.org,https://api.github.com/repos/python/pythonineducation.org
+61442459,tlsproxy,python/tlsproxy,,https://github.com/python/tlsproxy,https://api.github.com/repos/python/tlsproxy
+63972479,devguide,python/devguide,The Python developer's guide,https://github.com/python/devguide,https://api.github.com/repos/python/devguide
+65913794,overload-sig,python/overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",https://github.com/python/overload-sig,https://api.github.com/repos/python/overload-sig
+65949828,pyperformance,python/pyperformance,Python Performance Benchmark Suite,https://github.com/python/pyperformance,https://api.github.com/repos/python/pyperformance
+67442350,release-tools,python/release-tools,Scripts for making (C)Python releases,https://github.com/python/release-tools,https://api.github.com/repos/python/release-tools
+76080865,core-workflow,python/core-workflow,Issue tracker for CPython's workflow,https://github.com/python/core-workflow,https://api.github.com/repos/python/core-workflow
+80488055,buildmaster-config,python/buildmaster-config,Configuration for buildbot.python.org,https://github.com/python/buildmaster-config,https://api.github.com/repos/python/buildmaster-config
+81598961,cpython,python/cpython,The Python programming language,https://github.com/python/cpython,https://api.github.com/repos/python/cpython
+83239542,docker-bpo,python/docker-bpo,Docker image for bugs.python.org,https://github.com/python/docker-bpo,https://api.github.com/repos/python/docker-bpo
+87574304,bedevere,python/bedevere,A bot to help identify missing information for CPython pull requests,https://github.com/python/bedevere,https://api.github.com/repos/python/bedevere
+92079817,cpython-source-deps,python/cpython-source-deps,Source for packages that the cpython build process depends on,https://github.com/python/cpython-source-deps,https://api.github.com/repos/python/cpython-source-deps
+92080048,cpython-bin-deps,python/cpython-bin-deps,Binaries that the cpython build process depends on,https://github.com/python/cpython-bin-deps,https://api.github.com/repos/python/cpython-bin-deps
+92097535,python-docs-fr,python/python-docs-fr,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,https://github.com/python/python-docs-fr,https://api.github.com/repos/python/python-docs-fr
+93341818,python-docs-theme,python/python-docs-theme,Sphinx theme for Python documentation,https://github.com/python/python-docs-theme,https://api.github.com/repos/python/python-docs-theme
+94006355,python-docs-hu,python/python-docs-hu,Hungarian Translation of the Python Documentation,https://github.com/python/python-docs-hu,https://api.github.com/repos/python/python-docs-hu
+94006436,python-docs-ja,python/python-docs-ja,Japanese Translation of the Python Documentation,https://github.com/python/python-docs-ja,https://api.github.com/repos/python/python-docs-ja
+94006508,python-docs-bn-in,python/python-docs-bn-in,Bengali Translation of the Python Documentation,https://github.com/python/python-docs-bn-in,https://api.github.com/repos/python/python-docs-bn-in
+95158375,python-docs-pt-br,python/python-docs-pt-br,Brazilian Portuguese translation of the Python Documentation,https://github.com/python/python-docs-pt-br,https://api.github.com/repos/python/python-docs-pt-br
+95175803,psf-infra-meta,python/psf-infra-meta,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),https://github.com/python/psf-infra-meta,https://api.github.com/repos/python/psf-infra-meta
+99449805,consul-operator,python/consul-operator,A kubernetes operator for consul,https://github.com/python/consul-operator,https://api.github.com/repos/python/consul-operator
+100368452,redistributor-guide,python/redistributor-guide,Guidance & recommendations for anyone publishing their own binary builds of CPython,https://github.com/python/redistributor-guide,https://api.github.com/repos/python/redistributor-guide
+100623862,psf-community-resources,python/psf-community-resources,Short guides to PSF-related resources,https://github.com/python/psf-community-resources,https://api.github.com/repos/python/psf-community-resources
+102508556,miss-islington,python/miss-islington,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,https://github.com/python/miss-islington,https://api.github.com/repos/python/miss-islington
+114343554,bpo-builder,python/bpo-builder,bugs.python.org builder image & other deployment artifacts,https://github.com/python/bpo-builder,https://api.github.com/repos/python/bpo-builder
+117242222,python-docs-ko,python/python-docs-ko,Korean translation of the Python documentation,https://github.com/python/python-docs-ko,https://api.github.com/repos/python/python-docs-ko
+127166423,python-dev-survey,python/python-dev-survey,Place for gathering feedback from the public on the Python Developers Survey,https://github.com/python/python-dev-survey,https://api.github.com/repos/python/python-dev-survey
+137490374,bugs.python.org,python/bugs.python.org,Meta-issue tracker for bugs.python.org,https://github.com/python/bugs.python.org,https://api.github.com/repos/python/bugs.python.org
+138458545,python-docs-zh-tw,python/python-docs-zh-tw,Traditional Chinese (zh-tw) translation of the Python Documentation,https://github.com/python/python-docs-zh-tw,https://api.github.com/repos/python/python-docs-zh-tw
+148399527,blurb_it,python/blurb_it,`blurb add` over the internet,https://github.com/python/blurb_it,https://api.github.com/repos/python/blurb_it
+154145163,python-docs-zh-cn,python/python-docs-zh-cn,Simplified Chinese translation of the Python documentation,https://github.com/python/python-docs-zh-cn,https://api.github.com/repos/python/python-docs-zh-cn
+165752308,mypy_extensions,python/mypy_extensions,Extensions for mypy,https://github.com/python/mypy_extensions,https://api.github.com/repos/python/mypy_extensions
+170376737,steering-council,python/steering-council,Communications from the Steering Council,https://github.com/python/steering-council,https://api.github.com/repos/python/steering-council
+172050043,codespeed,python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,https://github.com/python/codespeed,https://api.github.com/repos/python/codespeed
+182553592,python-docs-it,python/python-docs-it,Italian translation of the Python documentation.,https://github.com/python/python-docs-it,https://api.github.com/repos/python/python-docs-it
+185224402,python-docs-es,python/python-docs-es,Spanish translation of the Python documentation.,https://github.com/python/python-docs-es,https://api.github.com/repos/python/python-docs-es
+189480743,cherry-picker,python/cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,https://github.com/python/cherry-picker,https://api.github.com/repos/python/cherry-picker
+189506228,.github,python/.github,Organization-wide GitHub settings,https://github.com/python/.github,https://api.github.com/repos/python/.github
+214049428,python-docs-id,python/python-docs-id,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,https://github.com/python/python-docs-id,https://api.github.com/repos/python/python-docs-id
+227235970,python-docs-pl,python/python-docs-pl,Polskie tłumaczenie dokumentacji Pythona,https://github.com/python/python-docs-pl,https://api.github.com/repos/python/python-docs-pl
+228462148,exceptiongroups,python/exceptiongroups,An early draft of a PEP around Exception Groups in Python,https://github.com/python/exceptiongroups,https://api.github.com/repos/python/exceptiongroups
+237821775,hugs.python.org,python/hugs.python.org,,https://github.com/python/hugs.python.org,https://api.github.com/repos/python/hugs.python.org
+242158882,tzdata,python/tzdata,Python package wrapping the IANA time zone database,https://github.com/python/tzdata,https://api.github.com/repos/python/tzdata
+269418584,pythoncapi-compat,python/pythoncapi-compat,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,https://github.com/python/pythoncapi-compat,https://api.github.com/repos/python/pythoncapi-compat
+285913947,core-sprint,python/core-sprint,Repo for Virtual Core Dev Sprint 2020,https://github.com/python/core-sprint,https://api.github.com/repos/python/core-sprint
+306147182,importlib_resources,python/importlib_resources,Backport of the importlib.resources module,https://github.com/python/importlib_resources,https://api.github.com/repos/python/importlib_resources
+306448340,importlib_metadata,python/importlib_metadata,Library to access metadata for Python packages,https://github.com/python/importlib_metadata,https://api.github.com/repos/python/importlib_metadata
+309193997,pootle-python-org-backup,python/pootle-python-org-backup,,https://github.com/python/pootle-python-org-backup,https://api.github.com/repos/python/pootle-python-org-backup
+329680286,language-summit,python/language-summit,Resources for the annual Python Language Summit,https://github.com/python/language-summit,https://api.github.com/repos/python/language-summit
+358684955,docs-community,python/docs-community,Community management for documentation contributors and the Docs Workgroup,https://github.com/python/docs-community,https://api.github.com/repos/python/docs-community
+389008456,discord-bot,python/discord-bot,Discord Bot for Core Devs Discord server,https://github.com/python/discord-bot,https://api.github.com/repos/python/discord-bot
+439623558,python-docs-tr,python/python-docs-tr,Turkish Translation of the Python Documentation,https://github.com/python/python-docs-tr,https://api.github.com/repos/python/python-docs-tr
+494077289,typing_extensions,python/typing_extensions,Backported and experimental type hints for Python,https://github.com/python/typing_extensions,https://api.github.com/repos/python/typing_extensions
+504323168,python-docs-uk,python/python-docs-uk,Ukrainian translation of the Python Documentation,https://github.com/python/python-docs-uk,https://api.github.com/repos/python/python-docs-uk
+656847333,bench_runner,python/bench_runner,Code for running pyperformance benchmarks on Github Action runners,https://github.com/python/bench_runner,https://api.github.com/repos/python/bench_runner
+724378571,typing-council,python/typing-council,Decisions by the Python Typing Council,https://github.com/python/typing-council,https://api.github.com/repos/python/typing-council
+735568182,python-docs-ru,python/python-docs-ru,Russian Translation of the Python Docs,https://github.com/python/python-docs-ru,https://api.github.com/repos/python/python-docs-ru
+740726840,editorial-board,python/editorial-board,Communications of the Python Documentation Editorial Board,https://github.com/python/editorial-board,https://api.github.com/repos/python/editorial-board
+772031619,python-docs-el,python/python-docs-el,Greek Translation of the Python Documentation,https://github.com/python/python-docs-el,https://api.github.com/repos/python/python-docs-el
+775007678,blurb,python/blurb,Command-line tool to manage CPython Misc/NEWS.d entries,https://github.com/python/blurb,https://api.github.com/repos/python/blurb
+819981950,webhook-mailer,python/webhook-mailer,GitHub Webhooks -> Email,https://github.com/python/webhook-mailer,https://api.github.com/repos/python/webhook-mailer
+821105577,psrt-ghsa-bot,python/psrt-ghsa-bot,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,https://github.com/python/psrt-ghsa-bot,https://api.github.com/repos/python/psrt-ghsa-bot
+861901369,cpython-devcontainers,python/cpython-devcontainers,Repository for devcontainers of CPython,https://github.com/python/cpython-devcontainers,https://api.github.com/repos/python/cpython-devcontainers
+930032802,python-docs-fa,python/python-docs-fa,Farsi (Persian) translation of the official Python documentation,https://github.com/python/python-docs-fa,https://api.github.com/repos/python/python-docs-fa
+942644792,python-docs-ro,python/python-docs-ro,O traducere în românește a documentației Python.,https://github.com/python/python-docs-ro,https://api.github.com/repos/python/python-docs-ro
+974364212,pymanager,python/pymanager,The Python Install Manager (for Windows),https://github.com/python/pymanager,https://api.github.com/repos/python/pymanager
+1006259285,memory.python.org,python/memory.python.org,A memory benchmarking and analysis tool for CPython development,https://github.com/python/memory.python.org,https://api.github.com/repos/python/memory.python.org
+1037538655,python-docs-sv,python/python-docs-sv,Sweedish Translation of the Python Documentation,https://github.com/python/python-docs-sv,https://api.github.com/repos/python/python-docs-sv
+1075604713,prebuilt-cpython,python/prebuilt-cpython,Repository for discussing/planning prebuilt binaries of CPython,https://github.com/python/prebuilt-cpython,https://api.github.com/repos/python/prebuilt-cpython
+1098149642,library-fuzzers,python/library-fuzzers,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",https://github.com/python/library-fuzzers,https://api.github.com/repos/python/library-fuzzers
+1156848641,python-insider-blog,python/python-insider-blog,,https://github.com/python/python-insider-blog,https://api.github.com/repos/python/python-insider-blog
+1266055386,python-docs-pa,python/python-docs-pa,Punjabi (India) translation of the Python Documentation.,https://github.com/python/python-docs-pa,https://api.github.com/repos/python/python-docs-pa
+1361702516,python-docs-de,python/python-docs-de,German translation of the Python Documentation,https://github.com/python/python-docs-de,https://api.github.com/repos/python/python-docs-de
+1367449019,turtle-translations,python/turtle-translations,Translations of the docstrings of Python's 'turtle' module.,https://github.com/python/turtle-translations,https://api.github.com/repos/python/turtle-translations
+1376359880,packaging-council,python/packaging-council,Public Records from the Python Packaging Council,https://github.com/python/packaging-council,https://api.github.com/repos/python/packaging-council
